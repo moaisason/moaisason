@@ -1,5 +1,13 @@
 ## Hi there 👋
+Or "Hej hej" as we say in Sweden.
+Beauty therapist turning into tech-person.
 
+- 🔭 I’m currently working on my portfolio.
+- 🌱 I’m currently learning Wed development.
+- 🤔 I’m looking for help with Javascript and some kizomba moves.
+- 💬 Ask me about skincare, salsa dancing and best places to eat out.
+- 📫 How to reach me: www.linkedin.com/in/moa-isaksson-0027321b1
+- ⚡ Fun fact: According to spotify I'm one of the top 5% music-listeners in the world.
 <!--
 **moaisason/moaisason** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
